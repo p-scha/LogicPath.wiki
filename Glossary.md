@@ -1,5 +1,3 @@
-# Glossary
-
 **Interactive Module:** Lessons progress from informal reasoning to formal logic, allowing
 learners to build foundational skills before advancing to symbolic logic, argument
 mapping, and structured problem solving.-solving.
