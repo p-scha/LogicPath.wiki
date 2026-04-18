@@ -1,3 +1,5 @@
+**Author:** Caleb Anderson
+
 **Operating System:** The foundational software that manages a computer's hardware, memory, and software processes, acting as an intermediary between the user and the computer.
 
 **Web Browser:** A software application used to access, retrieve, and display information from the World Wide Web, including websites, images, and videos.
