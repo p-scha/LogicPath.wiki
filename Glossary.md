@@ -2,27 +2,17 @@
 
 **Web Browser:** A software application used to access, retrieve, and display information from the World Wide Web, including websites, images, and videos.
 
-**Interactive Module:** Lessons progress from informal reasoning to formal logic, allowing
-learners to build foundational skills before advancing to symbolic logic, argument
-mapping, and structured problem solving.-solving.
+**Interactive Module:** Lessons progress from informal reasoning to formal logic, allowing learners to build foundational skills before advancing to symbolic logic, argument mapping, and structured problem solving.
 
-**Gamified Learning:** Quests, streaks, badges, and achievements motivate sustained
-engagement and transform logic practice into a rewarding, game-like experience.
+**Gamified Learning:** a pedagogical approach that incorporates game-design elements, such as points, badges, leaderboards, and leveling up, into non-game educational environments to increase motivation, engagement, and retention.
 
-**Real-World Application:** Real-World Application are exercises that appear weekly with
-contemporary examples drawn from news media, public discourse, and practical decision-
-making scenarios. This bridges the gap between theoretical logic and applied reasoning
-using contextual scenarios.
+**Real-World Application:** Real-World Application are exercises that appear weekly with contemporary examples drawn from news media, public discourse, and practical decision-making scenarios. This bridges the gap between theoretical logic and applied reasoning using contextual scenarios.
 
-**Adaptive Learning:** An adaptive logic engine which dynamically adjusts content
-difficulty based on the user performance metrics such as accuracy rate. This prevents
-cognitive overload or stagnation while providing an individualized progression.
+**Adaptive Learning:** An adaptive logic engine which dynamically adjusts content difficulty based on the user performance metrics such as accuracy rate. This prevents cognitive overload or stagnation while providing an individualized progression.
 
-**Visual Aids:** The platform will integrate diagrams, logical flowcharts, argument maps, and
-interactive simulations to reduce abstraction when learning formal logic
+**Visual Aids:** an item of illustrative matter, such as a film, slide, or model, designed to supplement written or spoken information so that it can be understood more easily.
 
-**Logic:** the systematic use of symbolic and mathematical techniques to determine the
-forms of valid deductive argument.
+**Logic:** the systematic use of symbolic and mathematical techniques to determine the forms of valid deductive argument.
 
 **Formal/Informal Logic:** Formal (or symbolic) logic is the study of arguments and reasoning by examining their abstract structure rather than their concrete content. Informal logic is the study of reasoning, argumentation, and critical thinking as they occur in everyday language, public debate, and ordinary discourse.
 
