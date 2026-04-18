@@ -1,5 +1,11 @@
 **Author:** Caleb Anderson
 
+---
+
+**Hardware:** the physical components that make up a computer system and enable it to perform essential functions, such as input, output, processing and storage.
+
+**Software:** the programs and other operating information used by a computer.
+
 **Operating System:** The foundational software that manages a computer's hardware, memory, and software processes, acting as an intermediary between the user and the computer.
 
 **Web Browser:** A software application used to access, retrieve, and display information from the World Wide Web, including websites, images, and videos.
