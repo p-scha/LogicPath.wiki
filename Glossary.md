@@ -1,3 +1,7 @@
+**Operating System:** The foundational software that manages a computer's hardware, memory, and software processes, acting as an intermediary between the user and the computer.
+
+**Web Browser:** A software application used to access, retrieve, and display information from the World Wide Web, including websites, images, and videos.
+
 **Interactive Module:** Lessons progress from informal reasoning to formal logic, allowing
 learners to build foundational skills before advancing to symbolic logic, argument
 mapping, and structured problem solving.-solving.
@@ -20,11 +24,8 @@ interactive simulations to reduce abstraction when learning formal logic
 **Logic:** the systematic use of symbolic and mathematical techniques to determine the
 forms of valid deductive argument.
 
-**Formal/Informal Logic:** Formal logic is based off deductively valid reasoning. Informal
-logic is based off natural languages.
+**Formal/Informal Logic:** Formal (or symbolic) logic is the study of arguments and reasoning by examining their abstract structure rather than their concrete content. Informal logic is the study of reasoning, argumentation, and critical thinking as they occur in everyday language, public debate, and ordinary discourse.
 
-**IDE:** Integrated Development Environment
+**Integrated Development Environment (IDE):** A software application that helps programmers develop software code efficiently, typically combining a source code editor, build automation tools, and a debugger into a single graphical user interface. It maximizes productivity through features like syntax highlighting, code completion, and version control.
 
-**CI:** Continuous Integration
-
-**CD:** Continuous Deployment
+**CI/CD:** Continuous integration (CI) refers to the practice of automatically and frequently integrating code changes into a shared source code repository. Continuous delivery and/or deployment (CD) is a 2 part process that refers to the integration, testing, and delivery of code changes. Continuous delivery stops short of automatic production deployment, while continuous deployment automatically releases the updates into the production environment.
