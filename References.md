@@ -1,4 +1,4 @@
-**Author:** Krisna Paneru
+**Author:** Krishna Paneru
 
 ---
 
