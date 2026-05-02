@@ -26,9 +26,3 @@
 
 1) System records: XP, Level & Complete Modules
 2) User's profile state is updated
-
-# Instructor Assignment Process
-
-1) Instructor selects and/or organizes modules/questions
-2) They're assigned to students
-3) Students access assigned content
