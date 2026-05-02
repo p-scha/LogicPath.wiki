@@ -82,6 +82,12 @@
 
 <img width="326" height="387" alt="Screenshot 2026-05-02 112614" src="https://github.com/user-attachments/assets/4085478c-ff9f-474e-93aa-7140a861de45" />
 
+# Arena Interface
+
+* Displays the Arena to access the Real-World Reasoning
+
+<img width="1304" height="687" alt="image" src="https://github.com/user-attachments/assets/e9114724-734a-4584-9904-e7b8c46cf856" />
+
 # Settings Interface
 
 * User preferences
