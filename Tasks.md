@@ -37,9 +37,3 @@
 * Open/close module panel
 * Start module from panel
 * Select module lesson from module select interface
-
-# Instructor Tasks
-
-* Select modules and contents (lessons/exercises/tests)
-* Re-organize modules and contents
-* Set assignment availability
