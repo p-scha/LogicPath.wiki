@@ -1,4 +1,4 @@
-**Authors:** Paul Schacht, Caleb Anderson
+**Authors:** Paul Schacht, Caleb Anderson, Trent Thorne
 
 ---
 # Start Menu Interface
