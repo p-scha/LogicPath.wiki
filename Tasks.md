@@ -1,4 +1,4 @@
-**Authors:** Paul Schacht
+**Authors:** Paul Schacht, Trent Thorne
 
 ---
 # Authentication Tasks
